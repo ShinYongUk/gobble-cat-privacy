@@ -1,0 +1,12 @@
+{
+  "android": {
+    "minimum": "1.0",
+    "latest": "1.0",
+    "store": ""
+  },
+  "ios": {
+    "minimum": "1.0",
+    "latest": "1.0",
+    "store": "https://apps.apple.com/app/id6847937721"
+  }
+}
