@@ -29,7 +29,7 @@ li{margin:0 0 6px}
 <body>
 <header><div class="in">
 <h1>먹보냥: 흡수 RPG 개인정보처리방침</h1>
-<p>시행일: 2026년 12월 29일</p>
+<p>시행일: 2026년 12월 31일</p>
 <nav><a href="#ko">한국어</a><a href="#en" lang="en">English</a></nav>
 </div></header>
 <main>
@@ -37,15 +37,25 @@ li{margin:0 0 6px}
 <p>YongHyeseung(이하 "개발자")은 먹보냥: 흡수 RPG(Gobble Cat: Eat &amp; Grow RPG, 이하 "게임")를 이용하는 분의 개인정보를 다음과 같이 다룹니다.</p>
 <p class="note">바뀐 내용: 2026년 12월 28일부터 배포하는 버전은 게임을 고치고 난이도를 맞추기 위해 이용 기록을 수집합니다. 설정에서 언제든지 끌 수 있습니다. 그 전에 배포한 버전은 이용 기록을 보내지 않습니다.</p>
 <p class="note">바뀐 내용: 2026년 12월 29일부터 배포하는 버전에는 Google AdMob의 보상형 광고와 결제 기능이 들어갑니다. 광고와 결제에 필요한 정보의 처리 내용을 더했습니다.</p>
+<p class="note">바뀐 내용: 2026년 12월 31일부터 배포하는 버전은 게임 진행을 게임 서버에 저장하고, 이용 기록을 Unity Analytics 대신 Google Analytics로 수집합니다. 게임 안에서 계정을 삭제하면 서버에 저장한 게임 정보를 지웁니다.</p>
 <h3>1. 수집하는 정보</h3>
-<p>회원 가입은 없으며 이름, 연락처, 게임 안에서 정한 이름은 수집하지 않습니다. 이용 기록 수집이 켜져 있으면 Unity Analytics로 다음 정보를 수집합니다.</p>
+<p>회원 가입은 없으며 실명, 이메일, 전화번호는 받지 않습니다. 게임을 처음 켜면 게임 계정이 자동으로 만들어집니다.</p>
+<p>게임을 저장하고 이어서 하려면 다음 정보가 필요합니다. 이 정보는 게임 서버에 저장하며, 이용 기록 수집을 꺼도 처리합니다.</p>
+<ul>
+<li>계정: 자동으로 만든 계정 번호와 로그인 정보. 계정 비밀번호를 만들면 원래 글자를 알 수 없게 바꿔서 저장합니다.</li>
+<li>게임 진행: 진행 상황, 가진 재화와 장비, 게임 설정, 플레이 시간, 게임 안에서 정한 이름. 이름은 정하지 않아도 됩니다.</li>
+<li>재화와 구매: 재화를 얻고 쓴 기록, 산 상품과 주문 번호</li>
+<li>기기와 접속: 기기 모델, 접속과 저장 시각, 정식 앱인지 확인한 결과와 변조가 의심되는 기록</li>
+</ul>
+<p>서버는 지나치게 많은 접속과 계정 생성을 막으려고 IP 주소로 횟수를 셉니다. IP 주소는 계정에 저장하지 않습니다. 새 계정을 만든 주소의 기록은 마지막으로 계정을 만든 뒤 하루 안에, 접속을 제한한 주소의 기록은 제한이 풀린 뒤 이틀 안에 지웁니다.</p>
+<p>이용 기록 수집이 켜져 있으면 Google Analytics로 다음 정보를 수집합니다.</p>
 <ul>
 <li>플레이 기록: 접속과 종료 시각, 플레이 시간, 진행 상황, 연 화면, 게임 안 재화의 획득과 사용, 광고를 본 횟수</li>
 <li>구매 기록: 산 상품, 가격, 결제 결과. 카드 번호 같은 결제 수단 정보는 받지 않습니다.</li>
 <li>오류와 성능: 오류의 종류와 위치, 화면 속도</li>
-<li>기기 정보: 기기 모델과 사양, 운영체제, 언어, 앱 버전, 배터리 잔량, 음량</li>
-<li>식별자: 설치할 때 만들어지는 번호, 기기 식별자</li>
-<li>접속 정보: IP 주소, IP 주소로 알아낸 대략적인 위치</li>
+<li>기기 정보: 기기 모델과 메모리 크기, 운영체제, 언어, 앱 버전</li>
+<li>식별자: 앱을 설치할 때 만들어지는 번호. 이용 기록에는 광고 ID와 게임 안 이름을 넣지 않습니다.</li>
+<li>접속 정보: IP 주소로 추정한 대략적인 위치</li>
 </ul>
 <p>광고와 결제에는 다음 정보가 필요하며, 이용 기록 수집을 꺼도 처리합니다.</p>
 <ul>
@@ -53,24 +63,43 @@ li{margin:0 0 6px}
 <li>결제: 결제는 Google Play나 App Store가 처리하며, 개발자는 카드 번호 같은 결제 수단 정보를 받지 않습니다. 상품을 지급하고 복원하려고 상품 종류, 거래 번호, 구매 시각을 처리합니다. 결제 기능을 제공하는 Unity에는 구매 기록, 기기와 앱의 식별자, 기기 정보, 오류와 성능 정보, 대략적인 위치가 전송됩니다.</li>
 </ul>
 <h3>2. 이용 목적</h3>
+<p>게임 서버에 저장한 정보는 게임을 이어서 하게 하고, 다른 기기로 계정을 옮기고, 산 상품을 지급하고, 부정 이용을 막는 데 씁니다.</p>
 <p>이용 기록은 오류를 고치고, 난이도와 상품 구성을 조정하고, 이용자가 어디에서 불편을 겪는지 알아보는 데만 씁니다. 맞춤 광고에는 쓰지 않습니다.</p>
 <p>광고 정보는 광고를 보여 주고, 광고 성과를 분석하고, 부정 이용을 막는 데 쓰입니다. 결제 정보는 산 상품을 지급하고 복원하며, 결제 오류를 찾고 매출을 확인하는 데 쓰입니다.</p>
 <h3>3. 수집을 끄는 방법</h3>
-<p>게임 설정의 계정 화면에서 "플레이 기록 보내기"를 끄면 수집을 멈춥니다. 기기에 남은 기록을 지우고, 이미 보낸 기록은 Unity에 삭제를 요청합니다. 꺼도 게임은 똑같이 이용할 수 있습니다.</p>
+<p>게임 설정의 계정 화면에서 "플레이 기록 보내기"를 끄면 수집을 멈춥니다. 기기에 남은 기록을 지우고, 이미 보낸 기록은 Google에 삭제를 요청합니다. 꺼도 게임은 똑같이 이용할 수 있습니다.</p>
 <p>기기의 시간대가 유럽이나 중국이거나 시간대를 알 수 없으면 꺼진 상태로 시작하며, 이용자가 직접 켰을 때만 수집합니다.</p>
-<p>"플레이 기록 보내기"를 꺼도 광고와 결제에 필요한 정보는 1번과 같이 처리됩니다. 맞춤 광고를 원하지 않으면 기기의 광고 설정에서 광고 ID를 지우거나 맞춤 광고를 끄세요.</p>
+<p>"플레이 기록 보내기"를 꺼도 게임 저장, 광고, 결제에 필요한 정보는 1번과 같이 처리됩니다. 맞춤 광고를 원하지 않으면 기기의 광고 설정에서 광고 ID를 지우거나 맞춤 광고를 끄세요.</p>
 <h3>4. 처리 위탁과 국외 이전</h3>
-<p>개발자는 이용 기록의 수집과 분석, 결제 기능의 처리를 Unity에 맡깁니다. 이용 기록은 다음과 같이 이전됩니다.</p>
+<p>개발자는 게임 서버의 운영을 Cloudflare에, 이용 기록의 수집과 분석을 Google에, 결제 기능의 처리를 Unity에 맡깁니다. 정보는 모두 암호화된 통신으로 전송합니다.</p>
+<p>게임 저장 정보는 다음과 같이 이전됩니다.</p>
 <ul>
-<li>받는 곳: Unity Technologies(문의: <a href="mailto:DPO@unity3d.com">DPO@unity3d.com</a>)</li>
-<li>이전되는 나라: 미국을 비롯해 Unity가 시설을 둔 나라</li>
-<li>항목과 목적: 위 1번과 2번의 내용</li>
-<li>시기와 방법: 게임을 이용하는 동안 암호화된 통신으로 전송</li>
+<li>받는 곳: Cloudflare, Inc.(문의: <a href="mailto:privacyquestions@cloudflare.com">privacyquestions@cloudflare.com</a>)</li>
+<li>이전되는 나라: 이용자가 처음 접속한 곳과 가까운 나라를 비롯해 Cloudflare가 시설을 둔 나라</li>
+<li>항목과 목적: 1번의 게임 저장 정보와 IP 주소. 저장과 이어하기, 상품 지급, 부정 이용 방지</li>
+<li>시기: 게임을 켤 때와 이용하는 동안</li>
+<li>보관 기간: 아래 7번의 기간</li>
+<li>거부 방법: 게임을 이어서 하는 데 꼭 필요한 정보라서, 원하지 않으면 계정을 삭제하고 이용을 멈춰야 합니다.</li>
+</ul>
+<p>이용 기록은 다음과 같이 이전됩니다.</p>
+<ul>
+<li>받는 곳: Google LLC(문의: <a href="https://support.google.com/policies/answer/9581826">Google 개인정보 문의</a>)</li>
+<li>이전되는 나라: 미국을 비롯해 Google이 시설을 둔 나라. 분석용 사본은 대한민국(서울)에 저장합니다.</li>
+<li>항목과 목적: 1번의 이용 기록. 오류 수정과 난이도 조정</li>
+<li>시기: 이용 기록 수집을 켠 상태로 게임을 이용하는 동안</li>
 <li>보관 기간: 아래 7번의 기간</li>
 <li>거부 방법: 위 3번처럼 수집을 끄면 이전되지 않습니다.</li>
 </ul>
-<p>Unity는 성능과 진단 정보를 자체 서비스를 개선하는 데 쓸 수 있습니다. 자세한 내용은 <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity 개인정보처리방침</a>에서 볼 수 있습니다.</p>
-<p>결제 기능을 쓰면 1번의 결제 정보가 스토어에 연결하거나 구매할 때 암호화된 통신으로 Unity에 전송됩니다. Unity는 서비스를 운영하는 데 필요한 동안 거래 정보를 보관합니다. 상품을 사지 않으면 구매 기록은 전송되지 않습니다.</p>
+<p>결제 정보는 다음과 같이 이전됩니다.</p>
+<ul>
+<li>받는 곳: Unity Technologies(문의: <a href="mailto:DPO@unity3d.com">DPO@unity3d.com</a>)</li>
+<li>이전되는 나라: 미국을 비롯해 Unity가 시설을 둔 나라</li>
+<li>항목과 목적: 1번의 결제 정보. 결제 기능 제공</li>
+<li>시기: 게임이 스토어에 연결하거나 상품을 살 때. 상품을 사지 않으면 구매 기록은 전송되지 않습니다.</li>
+<li>보관 기간: Unity가 서비스를 운영하는 데 필요한 동안</li>
+<li>거부 방법: 결제 정보의 전송을 모두 막으려면 게임 이용을 멈춰야 합니다.</li>
+</ul>
+<p>Unity는 성능과 진단 정보를 자체 서비스를 개선하는 데 쓸 수 있습니다. 자세한 내용은 <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity 개인정보처리방침</a>과 <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare 개인정보처리방침</a>에서 볼 수 있습니다.</p>
 <p>광고를 위해 Google이 1번의 광고 정보를 받아 광고, 분석, 부정 이용 방지에 씁니다.</p>
 <ul>
 <li>받는 곳: Google LLC(문의: <a href="https://support.google.com/policies/answer/9581826">Google 개인정보 문의</a>)</li>
@@ -81,18 +110,27 @@ li{margin:0 0 6px}
 </ul>
 <p>자세한 내용은 <a href="https://policies.google.com/technologies/partner-sites?hl=ko">Google이 파트너의 사이트나 앱에서 정보를 쓰는 방법</a>과 <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a>에서 볼 수 있습니다. 위에 적은 곳 말고는 개인정보를 제3자에게 제공하지 않습니다.</p>
 <h3>5. 기기에 저장하는 정보</h3>
-<p>게임 저장 데이터, 게임 안에서 정한 이름, 산 상품과 거래 번호, 설정(언어, 소리, 화면 품질)은 이용자의 기기에 저장됩니다. 기기의 백업 기능을 켜 두면 Apple이나 Google의 백업에 포함될 수 있습니다.</p>
+<p>로그인 정보, 설정(언어, 소리, 화면 품질), 아직 보내지 않은 이용 기록은 이용자의 기기에 저장됩니다. 게임 진행은 게임 서버에 저장합니다. 이전 버전이 기기에 저장한 게임 진행은 서버로 옮긴 뒤 기기에서 지웁니다. 기기의 백업 기능을 켜 두면 Apple이나 Google의 백업에 포함될 수 있습니다.</p>
 <h3>6. 현재 시각을 확인하는 접속</h3>
 <p>게임은 시작할 때와 앱으로 돌아올 때 현재 시각을 확인하려고 Google, Cloudflare, Microsoft의 웹 서버에 접속합니다. 이때 IP 주소와 운영체제 종류처럼 인터넷 접속에 따르는 기본 정보가 해당 서버에 전달될 수 있습니다. 이 접속으로는 게임 진행 상황이나 이름을 보내지 않으며, 개발자는 이 접속 기록을 받지 않습니다.</p>
 <h3 id="delete">7. 보관과 데이터 삭제 요청</h3>
-<p>먹보냥: 흡수 RPG(Gobble Cat: Eat &amp; Grow RPG)가 수집한 이용 기록을 지우려면 다음과 같이 하세요. <a href="#delete-en" lang="en">English</a></p>
+<p>먹보냥: 흡수 RPG(Gobble Cat: Eat &amp; Grow RPG)의 계정과 정보를 지우려면 다음과 같이 하세요. <a href="#delete-en" lang="en">English</a></p>
+<p><b>계정과 게임 저장 정보</b></p>
 <ol>
 <li>게임을 열고 설정의 계정 화면으로 갑니다.</li>
-<li>"플레이 기록 보내기"를 끕니다. 끄는 즉시 수집을 멈추고 Unity에 삭제를 요청합니다.</li>
+<li>"계정 삭제"를 누르고, 다음 화면에서 "삭제"를 길게 누릅니다.</li>
+</ol>
+<p>서버에 저장한 계정 정보, 게임 진행, 이름, 재화 기록을 지우며, 되돌릴 수 없습니다. 이용 기록도 함께 삭제를 요청합니다. 게임을 이미 지웠거나 열 수 없으면 아래 11번의 메일로 요청하세요. 본인 계정인지 확인한 뒤 30일 안에 처리합니다.</p>
+<p>서버의 복구용 사본에 남은 정보는 30일 안에 지워집니다. 계정을 지워도 상품이 두 번 지급되지 않도록 주문 번호와 계정 번호의 연결 기록은 남습니다. 삭제 요청을 처리했는지 확인하는 데 쓰는, 원래 값을 알 수 없게 바꾼 번호도 남습니다. 계정을 지우지 않으면 게임 서비스를 운영하는 동안 정보를 보관합니다.</p>
+<p><b>이용 기록만</b></p>
+<ol>
+<li>게임을 열고 설정의 계정 화면으로 갑니다.</li>
+<li>"플레이 기록 보내기"를 끕니다. 끄는 즉시 수집을 멈추고 Google에 삭제를 요청합니다.</li>
 <li>인터넷에 연결된 상태로 잠시 둡니다. 요청이 끝나기 전에 게임이 꺼지면 다음에 켤 때 이어서 요청합니다.</li>
 </ol>
-<p>1번의 이용 기록을 모두 삭제하도록 요청합니다. 삭제를 요청하지 않은 개인정보는 Unity Analytics가 13개월 동안 보관한 뒤 지웁니다.</p>
-<p>게임을 삭제하면 기기에 저장된 정보는 지워지지만, 이미 보낸 이용 기록의 삭제까지 요청되지는 않습니다. 게임을 삭제하기 전에 위 설정을 먼저 끄세요. 백업에 남은 정보는 기기의 백업 설정에서 지울 수 있습니다.</p>
+<p>삭제를 요청하지 않은 이용 기록은 Google Analytics에 2개월 동안 보관됩니다. 앱을 설치할 때 만든 번호에 연결된 이용자 정보는 마지막으로 게임을 이용한 날부터 14개월 동안 보관됩니다. 기간이 지나면 지워지고, 여러 이용자의 기록을 합친 통계는 남습니다. 분석용 사본은 만든 날부터 60일 뒤에 지워집니다. 그 전에 사본까지 지우려면 게임을 지우기 전에 아래 11번의 메일로 요청하세요.</p>
+<p>이전 버전이 Unity Analytics로 보낸 이용 기록은 13개월 동안 보관한 뒤 지웁니다. 그 전에 지우려면 이전 버전에서 "플레이 기록 보내기"를 끄거나 아래 11번의 메일로 요청하세요.</p>
+<p>게임을 삭제하면 기기에 저장된 정보는 지워지지만, 서버에 저장한 정보와 이미 보낸 이용 기록은 지워지지 않습니다. 게임을 삭제하기 전에 위 방법으로 먼저 지우세요. 백업에 남은 정보는 기기의 백업 설정에서 지울 수 있습니다.</p>
 <p>결제 정보의 삭제는 아래 11번의 메일로 요청하면 Unity에 전달합니다. 이중 지급을 막거나 법에 따라 보관해야 하는 거래 정보는 남을 수 있습니다. Google Play와 App Store의 구매 내역은 각 스토어에 요청해야 합니다. 광고 ID는 기기의 광고 설정에서 지우거나 새로 만들 수 있습니다.</p>
 <h3>8. 문의 메일</h3>
 <p>이메일로 문의하면 답변을 위해 메일 주소와 내용을 사용하고, 처리가 끝난 뒤 30일 안에 지웁니다.</p>
@@ -105,19 +143,29 @@ li{margin:0 0 6px}
 </section>
 <section id="en" class="in en" lang="en">
 <h2>Gobble Cat: Eat &amp; Grow RPG Privacy Policy</h2>
-<p>Effective date: December 29, 2026</p>
+<p>Effective date: December 31, 2026</p>
 <p>This policy explains how YongHyeseung ("we") handles personal information in Gobble Cat: Eat &amp; Grow RPG ("the game").</p>
 <p class="note">What changed: Versions released on or after December 28, 2026 collect play data so that we can fix problems and balance the game. You can turn this off in the settings at any time. Earlier versions do not send play data.</p>
 <p class="note">What changed: Versions released on or after December 29, 2026 include rewarded ads from Google AdMob and in-app purchases. We added how the information needed for ads and purchases is handled.</p>
+<p class="note">What changed: Versions released on or after December 31, 2026 save your progress on our game server and collect play data through Google Analytics instead of Unity Analytics. Deleting your account in the game deletes the game information saved on the server.</p>
 <h3>1. Information we collect</h3>
-<p>There is no account to create, and we do not collect your name, contact details, or the name you choose in the game. When play data collection is on, we collect the following through Unity Analytics.</p>
+<p>You do not need to sign up, and we do not ask for your real name, email address, or phone number. A game account is created automatically the first time you open the game.</p>
+<p>We need the following information to save your game and let you continue it. It is stored on our game server and is processed even when play data collection is off.</p>
+<ul>
+<li>Account: an account number and sign-in information created automatically. If you create an account password, we store it in a form that cannot be read.</li>
+<li>Game progress: your progress, currency, equipment, game settings, play time, and the name you choose in the game. Choosing a name is optional.</li>
+<li>Currency and purchases: records of currency earned and spent, products purchased, and order numbers</li>
+<li>Device and connection: device model, the times you connect and save, whether the app is genuine, and signs of tampering</li>
+</ul>
+<p>To block excessive traffic and account creation, the server counts connections and new accounts by IP address. We do not save your IP address in your account. The record of an address that created an account is deleted within one day after the last account was created from it, and the record of a restricted address is deleted within two days after the restriction ends.</p>
+<p>When play data collection is on, we collect the following through Google Analytics.</p>
 <ul>
 <li>Play data: when you start and stop playing, play time, progress, screens opened, in-game currency earned and spent, and number of ads watched</li>
 <li>Purchase data: products purchased, prices, and purchase results. We never receive payment details such as your card number.</li>
 <li>Errors and performance: the type and location of errors, and frame rate</li>
-<li>Device information: device model and specifications, operating system, language, app version, battery level, and volume</li>
-<li>Identifiers: a number created when the game is installed, and a device identifier</li>
-<li>Connection information: your IP address and an approximate location based on it</li>
+<li>Device information: device model and memory size, operating system, language, and app version</li>
+<li>Identifiers: a number created when the app is installed. Play data does not include your advertising ID or in-game name.</li>
+<li>Connection information: an approximate location estimated from your IP address</li>
 </ul>
 <p>Ads and purchases need the following information, which is processed even when play data collection is off.</p>
 <ul>
@@ -125,24 +173,43 @@ li{margin:0 0 6px}
 <li>Purchases: Google Play or the App Store processes payments, and we never receive payment details such as your card number. We process the product, transaction number, and purchase time to deliver and restore purchases. Unity, which provides the purchase feature, receives purchase records, device and app identifiers, device information, error and performance information, and your approximate location.</li>
 </ul>
 <h3>2. How we use it</h3>
+<p>We use the information saved on the game server to let you continue your game, move your account to another device, deliver what you bought, and prevent abuse.</p>
 <p>We use play data only to fix errors, adjust difficulty and in-game products, and find out where players run into trouble. We do not use it for personalized ads.</p>
 <p>Ad information is used to show ads, measure how they perform, and prevent fraud. Purchase information is used to deliver and restore what you bought, find payment errors, and review sales.</p>
 <h3>3. How to turn collection off</h3>
-<p>Turn off "Share Play Data" on the Account page in the game settings. We then stop collecting, delete the records left on your device, and ask Unity to delete the data already sent. The game plays the same either way.</p>
+<p>Turn off "Share Play Data" on the Account page in the game settings. We then stop collecting, delete the records left on your device, and ask Google to delete the data already sent. The game plays the same either way.</p>
 <p>If your device's time zone is in Europe or China, or cannot be determined, collection starts off, and we collect data only if you turn it on yourself.</p>
-<p>Turning off "Share Play Data" does not affect the information needed for ads and purchases described in section 1. If you do not want personalized ads, delete your advertising ID or turn off personalized ads in your device's ad settings.</p>
-<h3>4. Processing by Unity and Google, and international transfer</h3>
-<p>We use Unity to collect and analyze play data and to provide the purchase feature. Play data is transferred as follows.</p>
+<p>Turning off "Share Play Data" does not affect the information needed for game saves, ads, and purchases described in section 1. If you do not want personalized ads, delete your advertising ID or turn off personalized ads in your device's ad settings.</p>
+<h3>4. Service providers and international transfer</h3>
+<p>We use Cloudflare to run the game server, Google to collect and analyze play data, and Unity to provide the purchase feature. All of this information is sent over encrypted connections.</p>
+<p>Game save information is transferred as follows.</p>
+<ul>
+<li>Recipient: Cloudflare, Inc. (contact: <a href="mailto:privacyquestions@cloudflare.com">privacyquestions@cloudflare.com</a>)</li>
+<li>Countries: a country near where you first connect, and other countries where Cloudflare has facilities</li>
+<li>Data and purpose: the game save information in section 1 and your IP address, used to save and continue your game, deliver purchases, and prevent abuse</li>
+<li>When: when you open the game and while you play</li>
+<li>Retention: the period described in section 7</li>
+<li>How to refuse: the game needs this information to continue your progress. If you do not want it transferred, delete your account and stop using the game.</li>
+</ul>
+<p>Play data is transferred as follows.</p>
+<ul>
+<li>Recipient: Google LLC (contact: <a href="https://support.google.com/policies/answer/9581826">Google privacy help</a>)</li>
+<li>Countries: the United States and other countries where Google has facilities. A copy for analysis is stored in South Korea (Seoul).</li>
+<li>Data and purpose: the play data in section 1, used to fix errors and adjust difficulty</li>
+<li>When: while you play with play data collection on</li>
+<li>Retention: the period described in section 7</li>
+<li>How to refuse: turn collection off as described in section 3, and no play data is transferred</li>
+</ul>
+<p>Purchase information is transferred as follows.</p>
 <ul>
 <li>Recipient: Unity Technologies (contact: <a href="mailto:DPO@unity3d.com">DPO@unity3d.com</a>)</li>
 <li>Countries: the United States and other countries where Unity has facilities</li>
-<li>Data and purpose: as described in sections 1 and 2</li>
-<li>When and how: sent over an encrypted connection while you play</li>
-<li>Retention: the period described in section 7</li>
-<li>How to refuse: turn collection off as described in section 3, and no data is transferred</li>
+<li>Data and purpose: the purchase information in section 1, used to provide the purchase feature</li>
+<li>When: when the game connects to the store or you make a purchase. If you do not buy anything, no purchase records are sent.</li>
+<li>Retention: for as long as Unity needs it to run the service</li>
+<li>How to refuse: to stop all purchase information from being sent, you need to stop using the game</li>
 </ul>
-<p>Unity may use performance and diagnostic information to improve its own services. See the <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity privacy policy</a> for details.</p>
-<p>When the game connects to the store or you make a purchase, the purchase information in section 1 is sent to Unity over an encrypted connection. Unity keeps transaction information for as long as it is needed to run the service. If you do not buy anything, no purchase records are sent.</p>
+<p>Unity may use performance and diagnostic information to improve its own services. See the <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity privacy policy</a> and the <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare privacy policy</a> for details.</p>
 <p>Google receives the ad information in section 1 and uses it for advertising, analytics, and fraud prevention.</p>
 <ul>
 <li>Recipient: Google LLC (contact: <a href="https://support.google.com/policies/answer/9581826">Google privacy help</a>)</li>
@@ -153,18 +220,27 @@ li{margin:0 0 6px}
 </ul>
 <p>See <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use our services</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> for details. We do not share personal information with any other third parties.</p>
 <h3>5. Information stored on your device</h3>
-<p>Your save data, the name you choose in the game, the products you bought with their transaction numbers, and your settings (language, sound, graphics quality) are stored on your device. If device backup is turned on, they may be included in your Apple or Google backup.</p>
+<p>Your sign-in information, settings (language, sound, graphics quality), and play data not yet sent are stored on your device. Your progress is saved on the game server. Progress that an earlier version saved on your device is moved to the server and then removed from the device. If device backup is turned on, information stored on your device may be included in your Apple or Google backup.</p>
 <h3>6. Connections to check the time</h3>
 <p>When the game starts and when you return to it, it connects to web servers run by Google, Cloudflare, or Microsoft to check the current time. Those servers may receive basic connection information, such as your IP address and operating system type. The game does not send your progress or in-game name through these connections, and we do not receive records of them.</p>
 <h3 id="delete-en">7. Retention and data deletion requests</h3>
-<p>To delete the play data collected by Gobble Cat: Eat &amp; Grow RPG:</p>
+<p>To delete your account and information in Gobble Cat: Eat &amp; Grow RPG:</p>
+<p><b>Your account and saved game</b></p>
 <ol>
 <li>Open the game and go to the Account page in the settings.</li>
-<li>Turn off "Share Play Data". Collection stops right away, and the game asks Unity to delete your data.</li>
+<li>Tap "Delete Account", then press and hold "Delete" on the next screen.</li>
+</ol>
+<p>This deletes the account information, game progress, name, and currency records saved on the server, and cannot be undone. It also requests deletion of your play data. If you have already removed the game or cannot open it, email the address in section 11. We will confirm that the account is yours and complete the request within 30 days.</p>
+<p>Any information left in the server's recovery copies is deleted within 30 days. After deletion, we keep a record that links order numbers to the account number so that a purchase is not delivered twice. We also keep scrambled numbers that cannot be turned back into the original values, to confirm that a deletion request was handled. If you do not delete your account, we keep the information for as long as we run the game.</p>
+<p><b>Play data only</b></p>
+<ol>
+<li>Open the game and go to the Account page in the settings.</li>
+<li>Turn off "Share Play Data". Collection stops right away, and the game asks Google to delete your data.</li>
 <li>Stay connected to the internet for a moment. If the game closes before the request is finished, it tries again the next time you open the game.</li>
 </ol>
-<p>The request covers all the play data listed in section 1. If you do not request deletion, Unity Analytics keeps personal data for 13 months and then deletes it.</p>
-<p>Deleting the game removes the information stored on your device, but it does not ask Unity to delete play data already sent. Turn off the setting before you delete the game. You can remove backup copies in your device's backup settings.</p>
+<p>If you do not request deletion, Google Analytics keeps play data for 2 months. User information linked to the number created when the app is installed is kept for 14 months after you last play. Both are then deleted, and statistics that combine the records of many players remain. The copy for analysis is deleted 60 days after it is made. To have the copy deleted sooner, email the address in section 11 before you remove the game.</p>
+<p>Play data that earlier versions sent to Unity Analytics is kept for 13 months and then deleted. To have it deleted sooner, turn off "Share Play Data" in the earlier version or email the address in section 11.</p>
+<p>Removing the game deletes the information stored on your device, but not the information saved on the server or play data already sent. Delete them as described above before you remove the game. You can remove backup copies in your device's backup settings.</p>
 <p>To request deletion of purchase information, email the address in section 11 and we will pass the request to Unity. Transaction information needed to prevent duplicate delivery or required by law may be kept. For your purchase history on Google Play or the App Store, contact the store. You can delete or reset your advertising ID in your device's ad settings.</p>
 <h3>8. Email inquiries</h3>
 <p>If you email us, we use your address and message to reply, and delete them within 30 days after the inquiry is closed.</p>
